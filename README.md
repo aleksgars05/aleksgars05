@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Header dinámico estilo terminal -->
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=3000&pause=1000&color=89B4FA&center=true&vCenter=true&multiline=true&repeat=true&width=760&height=95&lines=Hola%2C+soy+Alexander+Cruz+Salvador+%F0%9F%91%8B;Ingeniero+en+Sistemas+Computacionales+%7C+Java+Full+Stack+Dev" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=1000&color=89B4FA&center=true&vCenter=true&multiline=true&repeat=true&width=820&height=85&lines=Hola%2C+soy+Alexander+Cruz+Salvador+%F0%9F%91%8B;Ing.+en+Sistemas+Computacionales+%7C+Java+Full+Stack" alt="Typing SVG" />
 
 <p align="center">
   Desarrollador de software apasionado por la programación, la inteligencia artificial, las redes y la ciberseguridad. Enfocado en construir soluciones web y móviles escalables con pensamiento lógico y código limpio.
